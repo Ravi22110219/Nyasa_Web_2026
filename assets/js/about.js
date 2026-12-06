@@ -27,11 +27,11 @@ class AboutPage {
       { name: 'Prabhat Kumar', image: 'assets/images/team/Prabhat.jpg' },
       { name: 'Pravalli Matta', image: 'assets/images/team/Pravalli Matta.jpeg' },
       { name: 'Prasad Pawar', image: 'assets/images/team/Prasad Pawar.jpg' },
-       
+
 
       { name: 'Shweta Roshia', image: 'assets/images/team/Shweta_Roshia_24110304.jpeg' },
       { name: 'Darpana Desai', image: 'assets/images/team/Darpana Desai.jpg' },
-            {
+      {
         name: 'Divyanshu Chandani',
         image: 'assets/images/team/Divyanshu Chandani.jpeg',
       },
@@ -44,18 +44,13 @@ class AboutPage {
         name: 'Nupoor Assudani',
         image: 'assets/images/team/Nupoor Assudani.jpg',
       },
-      
+
 
       {
         name: 'Meshvakumari Chaudhari',
         image: 'assets/images/team/Meshva_Chaudhari.jpg',
       },
-    
-      {
-        name: 'Modalavalasa Anusha',
-        image: 'assets/images/team/Modalavalasa_Anusha_%2024110206.jpg',
-      },
-      
+
       {
         name: 'Abhishek S',
         image: 'assets/images/team/Abhishek_S_23110008.png',
@@ -76,12 +71,12 @@ class AboutPage {
         name: 'Devanshu Dangar',
         image: 'assets/images/team/Devanshu_Dangar_25110092.jpg',
       },
-       {
+      {
         name: 'Dipali Singh',
         image: 'assets/images/team/Dipali singh 25510037.jpg',
       },
-      
-       
+
+
 
       {
         name: 'Goral Mashru',
@@ -107,49 +102,40 @@ class AboutPage {
         name: 'S Sanchana',
         image: 'assets/images/team/S Sanchana _25510104.jpg',
       },
-       
-       {
+
+      {
         name: 'Sejal Kadgi',
         image: 'assets/images/team/Sejal_Kadgi_24110323.jpg',
       },
-      
-       {
+
+      {
         name: 'Siri Durugapu',
         image: 'assets/images/team/Siri_Durugapu_24110343.png',
       },
-       {
+      {
         name: 'Sparsh Mishra',
         image: 'assets/images/team/Sparsh_Mishra_25510125.jpg',
       },
-       {
-        name: 'Tannu Gupta',
-        image: 'assets/images/team/Tannu Gupta_25510138.jpg',
-      },
-       {
+      {
         name: 'Tanushree Deshmukh',
         image: 'assets/images/team/Tanushree_Deshmukh_24110366.jpeg',
       },
       {
-        name: 'Tanvi Soni',
-        image: 'assets/images/team/Tanvi Soni.png',
-      },
-      
-       {
         name: 'Ujas Shah',
         image: 'assets/images/team/Ujas_Shah_24110376.jpg',
       },
 
-    
-      
 
-     
+
+
+
 
     ]
 
     if (this.organizingGrid) {
-    this.organizingGrid.innerHTML = organizingTeam
-      .map(
-        (member) => `
+      this.organizingGrid.innerHTML = organizingTeam
+        .map(
+          (member) => `
               <div class="member-card animate-on-scroll">
                   <div class="member-image" style="background-image: url('${member.image}')"></div>
                   <div class="member-info">
@@ -158,8 +144,8 @@ class AboutPage {
                   </div>
               </div>
           `,
-      )
-      .join('')
+        )
+        .join('')
     }
     // if (this.organizingGrid) {
     //   this.organizingGrid.innerHTML = organizingTeam
@@ -281,12 +267,12 @@ class AboutPage {
                         <h3>Core Team Members</h3>
                         <ul class="team-list">
                             ${team.members
-                              .map(
-                                (member) => `
+              .map(
+                (member) => `
                                 <li><strong>${member.name}</strong> - ${member.department}</li>
                             `,
-                              )
-                              .join('')}
+              )
+              .join('')}
                         </ul>
                     </div>
                 </div>
@@ -308,12 +294,12 @@ class AboutPage {
                     <div class="accordion-content">
                         <div class="team-list">
                             ${team.members
-                              .map(
-                                (member) => `
+              .map(
+                (member) => `
                                 <p><strong>${member.name}</strong> - ${member.department})</p>
                             `,
-                              )
-                              .join('')}
+              )
+              .join('')}
                         </div>
                     </div>
                 </div>
@@ -387,7 +373,7 @@ class AboutPage {
         department: 'Civil Engineering',
       },
 
-      
+
       {
         name: 'Akash Unnikrishnan',
         class: '2024',
