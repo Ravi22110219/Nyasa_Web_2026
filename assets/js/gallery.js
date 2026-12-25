@@ -23,6 +23,7 @@ class Gallery {
 
   init() {
     this.createGalleryImages()
+    this.allImages.sort((a, b) => new Date(b.date) - new Date(a.date))
     this.setupEventListeners()
     this.loadImages()
   }
@@ -67,10 +68,10 @@ class Gallery {
         url: 'assets/images/landingPagePhotos/DSC_0343.JPG',
       },
 
-     
+
 
       // healthcare
-      
+
       {
         id: 5,
         category: 'healthcare',
@@ -113,7 +114,7 @@ class Gallery {
         date: '2024-01-19',
         url: 'assets/images/sanjeevani/sanjeevani2024.png',
       },
-      
+
 
       // distribution - distribution drives
       {
@@ -286,11 +287,11 @@ class Gallery {
         date: '2026-04-12',
         url: 'assets/images/gallery/birthday (4).jpg',
       },
-      
-      
-      
 
-    
+
+
+
+
 
       // festivals 
       {
@@ -335,8 +336,8 @@ class Gallery {
         date: '2025-10-21',
         url: 'assets/images/gallery/diwali2.JPG',
       },
-      
-      
+
+
       // otherActivities
       {
         id: 39,
@@ -353,7 +354,7 @@ class Gallery {
         url: 'assets/images/other/ganesh.jpg',
       },
 
-          
+
 
       {
         id: 41,
@@ -363,246 +364,381 @@ class Gallery {
         url: 'assets/images/gallery/Taare_Zameen_Par.png',
       },
       {
-    id: 42,
-    category: 'distribution',
-    title: 'Outcampus Distribution Drive',
-    date: '2025-12-12',
-    url: 'assets/images/gallery/dd_bl_company_12_dec%20(1).JPG',
-  },
-  {
-    id: 43,
-    category: 'distribution',
-    title: 'Outcampus Distribution Drive',
-    date: '2025-12-12',
-    url: 'assets/images/gallery/dd_bl_company_12_dec%20(2).JPG',
-  },
-  {
-    id: 44,
-    category: 'distribution',
-    title: 'Outcampus Distribution Drive',
-    date: '2025-12-12',
-    url: 'assets/images/gallery/dd_bl_company_12_dec%20(3).JPG',
-  },
-  {
-    id: 45,
-    category: 'distribution',
-    title: 'Outcampus Distribution Drive',
-    date: '2025-12-12',
-    url: 'assets/images/gallery/dd_bl_company_12_dec%20(4).JPG',
-  },
-  {
-    id: 46,
-    category: 'distribution',
-    title: 'Outcampus Distribution Drive',
-    date: '2025-06-18',
-    url: 'assets/images/gallery/dd_bl_company_18_june%20(1).JPG',
-  },
-  {
-    id: 47,
-    category: 'distribution',
-    title: 'Outcampus Distribution Drive',
-    date: '2025-06-18',
-    url: 'assets/images/gallery/dd_bl_company_18_june%20(2).JPG',
-  },
-  {
-    id: 48,
-    category: 'distribution',
-    title: 'Outcampus Distribution Drive',
-    date: '2025-06-18',
-    url: 'assets/images/gallery/dd_bl_company_18_june%20(3).JPG',
-  },
-  {
-    id: 49,
-    category: 'distribution',
-    title: 'Outcampus Distribution Drive',
-    date: '2025-06-18',
-    url: 'assets/images/gallery/dd_bl_company_18_june%20(4).JPG',
-  },
-  {
-    id: 50,
-    category: 'distribution',
-    title: 'In-Campus Distribution Drive',
-    date: '2025-05-31',
-    url: 'assets/images/gallery/in_campus_dd_31_may%20(1).jpg',
-  },
-  {
-    id: 51,
-    category: 'distribution',
-    title: 'In-Campus Distribution Drive',
-    date: '2025-05-31',
-    url: 'assets/images/gallery/in_campus_dd_31_may%20(2).jpg',
-  },
-  {
-    id: 52,
-    category: 'distribution',
-    title: 'In-Campus Distribution Drive',
-    date: '2025-05-31',
-    url: 'assets/images/gallery/in_campus_dd_31_may%20(3).jpg',
-  },
-  {
-    id: 53,
-    category: 'distribution',
-    title: 'In-Campus Distribution Drive',
-    date: '2025-05-31',
-    url: 'assets/images/gallery/in_campus_dd_31_may%20(4).jpg',
-  },
-  {
-    id: 54,
-    category: 'distribution',
-    title: 'In-Campus Distribution Drive',
-    date: '2025-05-31',
-    url: 'assets/images/gallery/in_campus_dd_31_may%20(5).jpg',
-  },
-  {
-    id: 55,
-    category: 'distribution',
-    title: 'Stavya Colony Distribution Drive',
-    date: '2025-07-20',
-    url: 'assets/images/gallery/stavya_colony_dd_20_july%20(1).jpg',
-  },
-  {
-    id: 56,
-    category: 'distribution',
-    title: 'Stavya Colony Distribution Drive',
-    date: '2025-07-20',
-    url: 'assets/images/gallery/stavya_colony_dd_20_july%20(2).jpg',
-  },
-  {
-    id: 57,
-    category: 'festivals',
-    title: 'Onam Celebration 2025',
-    date: '2025-09-05',
-    url: 'assets/images/gallery/Onam_celebration_2025%20(1).JPG',
-  },
-  {
-    id: 58,
-    category: 'festivals',
-    title: 'Onam Celebration 2025',
-    date: '2025-09-05',
-    url: 'assets/images/gallery/Onam_celebration_2025%20(2).JPG',
-  },
-  {
-    id: 59,
-    category: 'festivals',
-    title: 'Onam Celebration 2025',
-    date: '2025-09-05',
-    url: 'assets/images/gallery/Onam_celebration_2025%20(3).JPG',
-  },
-  {
-    id: 60,
-    category: 'festivals',
-    title: 'Ganesh Chaturthi',
-    date: '2025-08-27',
-    url: 'assets/images/gallery/ganeshchaturthi.JPG',
-  },
-  {
-    id: 61,
-    category: 'festivals',
-    title: 'Ganesh Chaturthi 2025',
-    date: '2025-08-27',
-    url: 'assets/images/gallery/Ganesh_chaturthi_2025%20(1).JPG',
-  },
-  {
-    id: 62,
-    category: 'festivals',
-    title: 'Ganesh Chaturthi 2025',
-    date: '2025-08-27',
-    url: 'assets/images/gallery/Ganesh_chaturthi_2025%20(2).JPG',
-  },
-  {
-    id: 63,
-    category: 'festivals',
-    title: 'Ganesh Chaturthi 2025',
-    date: '2025-08-27',
-    url: 'assets/images/gallery/Ganesh_chaturthi_2025%20(3).JPG',
-  },
-  {
-    id: 64,
-    category: 'festivals',
-    title: 'Ganesh Chaturthi 2025',
-    date: '2025-08-27',
-    url: 'assets/images/gallery/Ganesh_chaturthi_2025%20(4).JPG',
-  },
-  {
-    id: 65,
-    category: 'festivals',
-    title: 'Ganesh Chaturthi 2025',
-    date: '2025-08-27',
-    url: 'assets/images/gallery/Ganesh_chaturthi_2025%20(5).JPG',
-  },
-  {
-    id: 66,
-    category: 'education',
-    title: 'Akanksha 3.0',
-    date: '2025-01-20',
-    url: 'assets/images/akanksha/Akanksha%203%20(1).jpeg',
-  },
-  {
-    id: 67,
-    category: 'education',
-    title: 'Akanksha 3.0',
-    date: '2025-02-26',
-    url: 'assets/images/akanksha/Akanksha%203%20(1).jpg',
-  },
-  {
-    id: 68,
-    category: 'education',
-    title: 'Akanksha 3.0',
-    date: '2025-03-18',
-    url: 'assets/images/akanksha/Akanksha%203%20(2).jpg',
-  },
-  {
-    id: 69,
-    category: 'education',
-    title: 'Akanksha 3.0',
-    date: '2025-04-10',
-    url: 'assets/images/akanksha/Akanksha%203%20(3).jpg',
-  },
-  {
-    id: 70,
-    category: 'otherActivities',
-    title: 'Science City Visit',
-    date: '2025-12-12',
-    url: 'assets/images/gallery/Science_city_visit_12_dec%20(1).jpg',
-  },
-  {
-    id: 71,
-    category: 'otherActivities',
-    title: 'Science City Visit',
-    date: '2025-12-12',
-    url: 'assets/images/gallery/Science_city_visit_12_dec%20(2).jpg',
-  },
-  {
-    id: 72,
-    category: 'otherActivities',
-    title: 'Science City Visit',
-    date: '2025-12-12',
-    url: 'assets/images/gallery/Science_city_visit_12_dec%20(3).jpg',
-  },
-  {
-    id: 73,
-    category: 'otherActivities',
-    title: 'Science City Visit',
-    date: '2025-12-12',
-    url: 'assets/images/gallery/Science_city_visit_12_dec%20(4).jpg',
-  },
-  {
-    id: 74,
-    category: 'otherActivities',
-    title: 'Science City Visit',
-    date: '2025-12-12',
-    url: 'assets/images/gallery/Science_city_visit_12_dec%20(5).jpg',
-  },
-  {
-    id: 75,
-    category: 'otherActivities',
-    title: 'Science City Visit',
-    date: '2025-12-12',
-    url: 'assets/images/gallery/Science_city_visit_12_dec%20(6).jpg',
-  },
+        id: 42,
+        category: 'distribution',
+        title: 'Outcampus Distribution Drive',
+        date: '2025-12-12',
+        url: 'assets/images/gallery/dd_bl_company_12_dec%20(1).JPG',
+      },
+      {
+        id: 43,
+        category: 'distribution',
+        title: 'Outcampus Distribution Drive',
+        date: '2025-12-12',
+        url: 'assets/images/gallery/dd_bl_company_12_dec%20(2).JPG',
+      },
+      {
+        id: 44,
+        category: 'distribution',
+        title: 'Outcampus Distribution Drive',
+        date: '2025-12-12',
+        url: 'assets/images/gallery/dd_bl_company_12_dec%20(3).JPG',
+      },
+      {
+        id: 45,
+        category: 'distribution',
+        title: 'Outcampus Distribution Drive',
+        date: '2025-12-12',
+        url: 'assets/images/gallery/dd_bl_company_12_dec%20(4).JPG',
+      },
+      {
+        id: 46,
+        category: 'distribution',
+        title: 'Outcampus Distribution Drive',
+        date: '2025-06-18',
+        url: 'assets/images/gallery/dd_bl_company_18_june%20(1).JPG',
+      },
+      {
+        id: 47,
+        category: 'distribution',
+        title: 'Outcampus Distribution Drive',
+        date: '2025-06-18',
+        url: 'assets/images/gallery/dd_bl_company_18_june%20(2).JPG',
+      },
+      {
+        id: 48,
+        category: 'distribution',
+        title: 'Outcampus Distribution Drive',
+        date: '2025-06-18',
+        url: 'assets/images/gallery/dd_bl_company_18_june%20(3).JPG',
+      },
+      {
+        id: 49,
+        category: 'distribution',
+        title: 'Outcampus Distribution Drive',
+        date: '2025-06-18',
+        url: 'assets/images/gallery/dd_bl_company_18_june%20(4).JPG',
+      },
+      {
+        id: 50,
+        category: 'distribution',
+        title: 'In-Campus Distribution Drive',
+        date: '2025-05-31',
+        url: 'assets/images/gallery/in_campus_dd_31_may%20(1).jpg',
+      },
+      {
+        id: 51,
+        category: 'distribution',
+        title: 'In-Campus Distribution Drive',
+        date: '2025-05-31',
+        url: 'assets/images/gallery/in_campus_dd_31_may%20(2).jpg',
+      },
+      {
+        id: 52,
+        category: 'distribution',
+        title: 'In-Campus Distribution Drive',
+        date: '2025-05-31',
+        url: 'assets/images/gallery/in_campus_dd_31_may%20(3).jpg',
+      },
+      {
+        id: 53,
+        category: 'distribution',
+        title: 'In-Campus Distribution Drive',
+        date: '2025-05-31',
+        url: 'assets/images/gallery/in_campus_dd_31_may%20(4).jpg',
+      },
+      {
+        id: 54,
+        category: 'distribution',
+        title: 'In-Campus Distribution Drive',
+        date: '2025-05-31',
+        url: 'assets/images/gallery/in_campus_dd_31_may%20(5).jpg',
+      },
+      {
+        id: 55,
+        category: 'distribution',
+        title: 'Stavya Colony Distribution Drive',
+        date: '2025-07-20',
+        url: 'assets/images/gallery/stavya_colony_dd_20_july%20(1).jpg',
+      },
+      {
+        id: 56,
+        category: 'distribution',
+        title: 'Stavya Colony Distribution Drive',
+        date: '2025-07-20',
+        url: 'assets/images/gallery/stavya_colony_dd_20_july%20(2).jpg',
+      },
+      {
+        id: 57,
+        category: 'festivals',
+        title: 'Onam Celebration 2025',
+        date: '2025-09-05',
+        url: 'assets/images/gallery/Onam_celebration_2025%20(1).JPG',
+      },
+      {
+        id: 58,
+        category: 'festivals',
+        title: 'Onam Celebration 2025',
+        date: '2025-09-05',
+        url: 'assets/images/gallery/Onam_celebration_2025%20(2).JPG',
+      },
+      {
+        id: 59,
+        category: 'festivals',
+        title: 'Onam Celebration 2025',
+        date: '2025-09-05',
+        url: 'assets/images/gallery/Onam_celebration_2025%20(3).JPG',
+      },
+      {
+        id: 60,
+        category: 'festivals',
+        title: 'Ganesh Chaturthi',
+        date: '2025-08-27',
+        url: 'assets/images/gallery/ganeshchaturthi.JPG',
+      },
+      {
+        id: 61,
+        category: 'festivals',
+        title: 'Ganesh Chaturthi 2025',
+        date: '2025-08-27',
+        url: 'assets/images/gallery/Ganesh_chaturthi_2025%20(1).JPG',
+      },
+      {
+        id: 62,
+        category: 'festivals',
+        title: 'Ganesh Chaturthi 2025',
+        date: '2025-08-27',
+        url: 'assets/images/gallery/Ganesh_chaturthi_2025%20(2).JPG',
+      },
+      {
+        id: 63,
+        category: 'festivals',
+        title: 'Ganesh Chaturthi 2025',
+        date: '2025-08-27',
+        url: 'assets/images/gallery/Ganesh_chaturthi_2025%20(3).JPG',
+      },
+      {
+        id: 64,
+        category: 'festivals',
+        title: 'Ganesh Chaturthi 2025',
+        date: '2025-08-27',
+        url: 'assets/images/gallery/Ganesh_chaturthi_2025%20(4).JPG',
+      },
+      {
+        id: 65,
+        category: 'festivals',
+        title: 'Ganesh Chaturthi 2025',
+        date: '2025-08-27',
+        url: 'assets/images/gallery/Ganesh_chaturthi_2025%20(5).JPG',
+      },
+      {
+        id: 66,
+        category: 'education',
+        title: 'Akanksha 3.0',
+        date: '2025-01-20',
+        url: 'assets/images/akanksha/Akanksha%203%20(1).jpeg',
+      },
+      {
+        id: 67,
+        category: 'education',
+        title: 'Akanksha 3.0',
+        date: '2025-02-26',
+        url: 'assets/images/akanksha/Akanksha%203%20(1).jpg',
+      },
+      {
+        id: 68,
+        category: 'education',
+        title: 'Akanksha 3.0',
+        date: '2025-03-18',
+        url: 'assets/images/akanksha/Akanksha%203%20(2).jpg',
+      },
+      {
+        id: 69,
+        category: 'education',
+        title: 'Akanksha 3.0',
+        date: '2025-04-10',
+        url: 'assets/images/akanksha/Akanksha%203%20(3).jpg',
+      },
+      {
+        id: 70,
+        category: 'otherActivities',
+        title: 'Science City Visit',
+        date: '2025-12-12',
+        url: 'assets/images/gallery/Science_city_visit_12_dec%20(1).jpg',
+      },
+      {
+        id: 71,
+        category: 'otherActivities',
+        title: 'Science City Visit',
+        date: '2025-12-12',
+        url: 'assets/images/gallery/Science_city_visit_12_dec%20(2).jpg',
+      },
+      {
+        id: 72,
+        category: 'otherActivities',
+        title: 'Science City Visit',
+        date: '2025-12-12',
+        url: 'assets/images/gallery/Science_city_visit_12_dec%20(3).jpg',
+      },
+      {
+        id: 73,
+        category: 'otherActivities',
+        title: 'Science City Visit',
+        date: '2025-12-12',
+        url: 'assets/images/gallery/Science_city_visit_12_dec%20(4).jpg',
+      },
+      {
+        id: 74,
+        category: 'otherActivities',
+        title: 'Science City Visit',
+        date: '2025-12-12',
+        url: 'assets/images/gallery/Science_city_visit_12_dec%20(5).jpg',
+      },
+      {
+        id: 75,
+        category: 'otherActivities',
+        title: 'Science City Visit',
+        date: '2025-12-12',
+        url: 'assets/images/gallery/Science_city_visit_12_dec%20(6).jpg',
+      },
 
-      
-      
+      // June 2026 onwards
+      {
+        id: 76,
+        category: 'education',
+        title: 'Nyasa School',
+        date: '2026-07-31',
+        url: 'assets/images/gallery/nyasa_school_2026_1.jpg',
+      },
+      {
+        id: 77,
+        category: 'education',
+        title: 'Nyasa School',
+        date: '2026-08-25',
+        url: 'assets/images/gallery/nyasa_school_2026_2.jpg',
+      },
+      {
+        id: 78,
+        category: 'education',
+        title: 'Nyasa School',
+        date: '2026-08-29',
+        url: 'assets/images/gallery/nyasa_school_2026_3.jpg',
+      },
+      {
+        id: 79,
+        category: 'education',
+        title: 'Nyasa School',
+        date: '2026-09-28',
+        url: 'assets/images/gallery/nyasa_school_2026_4.jpg',
+      },
+      {
+        id: 80,
+        category: 'education',
+        title: 'Nyasa School',
+        date: '2026-09-29',
+        url: 'assets/images/gallery/nyasa_school_2026_5.jpg',
+      },
+      {
+        id: 81,
+        category: 'education',
+        title: 'Nyasa School',
+        date: '2026-10-01',
+        url: 'assets/images/gallery/nyasa_school_2026_6.jpg',
+      },
+      {
+        id: 82,
+        category: 'education',
+        title: 'Teach for India',
+        date: '2026-10-18',
+        url: 'assets/images/gallery/teach_for_india_2026.jpg',
+      },
+      {
+        id: 83,
+        category: 'distribution',
+        title: 'Diwali Sweet Distribution',
+        date: '2026-11-06',
+        url: 'assets/images/gallery/diwali_sweet_distribution_2026_1.jpg',
+      },
+      {
+        id: 84,
+        category: 'distribution',
+        title: 'Diwali Sweet Distribution',
+        date: '2026-11-06',
+        url: 'assets/images/gallery/diwali_sweet_distribution_2026_2.jpg',
+      },
+      {
+        id: 85,
+        category: 'distribution',
+        title: 'Diwali Sweet Distribution',
+        date: '2026-11-06',
+        url: 'assets/images/gallery/diwali_sweet_distribution_2026_3.jpg',
+      },
+      {
+        id: 86,
+        category: 'events',
+        title: 'Nyasa X CCL',
+        date: '2026-09-26',
+        url: 'assets/images/gallery/nyasa_x_ccl_2026.jpg',
+      },
+      {
+        id: 87,
+        category: 'festivals',
+        title: 'Onam Celebration',
+        date: '2026-08-29',
+        url: 'assets/images/gallery/onam_2026_1.jpg',
+      },
+      {
+        id: 88,
+        category: 'festivals',
+        title: 'Onam Celebration',
+        date: '2026-08-29',
+        url: 'assets/images/gallery/onam_2026_2.jpg',
+      },
+      {
+        id: 89,
+        category: 'festivals',
+        title: 'Rakshabandhan Celebration',
+        date: '2026-08-29',
+        url: 'assets/images/gallery/rakshabandhan_2026_1.jpg',
+      },
+      {
+        id: 90,
+        category: 'festivals',
+        title: 'Rakshabandhan Celebration',
+        date: '2026-08-29',
+        url: 'assets/images/gallery/rakshabandhan_2026_2.jpg',
+      },
+      {
+        id: 91,
+        category: 'festivals',
+        title: 'Rakshabandhan Celebration',
+        date: '2026-08-29',
+        url: 'assets/images/gallery/rakshabandhan_2026_3.jpg',
+      },
+      {
+        id: 92,
+        category: 'festivals',
+        title: 'Rakshabandhan Celebration',
+        date: '2026-08-29',
+        url: 'assets/images/gallery/rakshabandhan_2026_4.jpg',
+      },
+      {
+        id: 93,
+        category: 'otherActivities',
+        title: 'Sabarmati Cleaning Drive',
+        date: '2026-06-04',
+        url: 'assets/images/gallery/sabarmati_cleaning_drive_2026_1.jpg',
+      },
+      {
+        id: 94,
+        category: 'otherActivities',
+        title: 'Sabarmati Cleaning Drive',
+        date: '2026-06-04',
+        url: 'assets/images/gallery/sabarmati_cleaning_drive_2026_2.jpg',
+      },
+
+
+
       // More images for pagination
       // {
       //   id: 16,
