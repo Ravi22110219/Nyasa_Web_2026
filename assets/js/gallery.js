@@ -24,6 +24,19 @@ class Gallery {
   init() {
     this.createGalleryImages()
     this.allImages.sort((a, b) => new Date(b.date) - new Date(a.date))
+
+    // Apply a gallery filter passed through the URL
+    const requestedFilter = new URLSearchParams(window.location.search).get('filter')
+    const matchingButton = Array.from(this.filterButtons).find(
+      (btn) => btn.dataset.filter === requestedFilter,
+    )
+
+    if (matchingButton) {
+      this.currentFilter = requestedFilter
+      this.filterButtons.forEach((btn) => btn.classList.remove('active'))
+      matchingButton.classList.add('active')
+    }
+
     this.setupEventListeners()
     this.loadImages()
   }
@@ -352,16 +365,6 @@ class Gallery {
         title: 'Ganesh Chaturthi event',
         date: '2025-09-05',
         url: 'assets/images/other/ganesh.jpg',
-      },
-
-
-
-      {
-        id: 41,
-        category: 'otherActivities',
-        title: 'Astronomy event',
-        date: '2025-11-05',
-        url: 'assets/images/gallery/Taare_Zameen_Par.png',
       },
       {
         id: 42,

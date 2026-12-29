@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="assets/css/navbar.css">
   <link rel="stylesheet" href="assets/css/footer.css">
   <link rel="stylesheet" href="assets/css/blog.css">
+  <link rel="stylesheet" href="assets/css/report.css">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
 
@@ -42,28 +43,53 @@
             <label for="yearFilter">Filter by Year:</label>
             <select id="yearFilter">
               <option value="all">All Years</option>
+              <option value="2026">2026</option>
+              <option value="2025">2025</option>
               <option value="2024">2024</option>
               <option value="2023">2023</option>
               <option value="2022">2022</option>
               <option value="2021">2021</option>
+              <option value="2020">2020</option>
             </select>
           </div>
           <div class="filter-group">
             <label for="categoryFilter">Filter by Category:</label>
             <select id="categoryFilter">
               <option value="all">All Categories</option>
+              <option value="half-yearly">Half-Yearly Reports</option>
               <option value="annual">Annual Reports</option>
-              <option value="education">Education</option>
-              <option value="healthcare">Healthcare</option>
-              <option value="environment">Environment</option>
-              <option value="financial">Financial</option>
             </select>
           </div>
         </div>
 
-        <div class="reports-container" id="reportsContainer">
+        <div class="reports-container reports-grid" id="reportsContainer">
           <!-- Reports will be populated by JavaScript -->
         </div>
+        <section class="reports-section">
+  <div class="section-title">
+    <h2>Half-Yearly Reports</h2>
+    <p>Explore Nyasa's half-yearly activity reports</p>
+  </div>
+
+  <div class="reports-grid">
+    <div class="report-card">
+      <div class="report-icon">
+        <i class="fas fa-file-pdf"></i>
+      </div>
+      <h3 class="report-title">Mid-Term Report AY 2026–27</h3>
+      <p class="report-details">
+        Half-yearly report documenting Nyasa's initiatives and activities during AY 2026–27.
+      </p>
+      <a href="assets/reports/Mid_Term_Report_2026-27.pdf"
+         class="report-download"
+         target="_blank"
+         rel="noopener noreferrer">
+        <i class="fas fa-download"></i>
+        Download PDF
+      </a>
+    </div>
+  </div>
+</section>
       </div>
     </section>
   </main>
