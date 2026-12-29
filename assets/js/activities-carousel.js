@@ -4,137 +4,114 @@
 // Make function globally available
 window.initActivitiesCarousel = function () {
   // Activity data with mapping to page sections
-  const activitiesData = [
+
+const activitiesData = [
     {
       title: 'Chetana Initiative',
-      description:
-        'Empowering Nyasa kids by providing elementary education at Nyasa School. The program aims to bridge educational gaps and create meaningful connections.',
+      description: 'Supporting children at Nyasa School through foundational learning, regular educational sessions, and the Pathway Programme.',
       category: 'education',
-      date: '2026 - Ongoing',
-      image: './assets/images/other/chetana.JPG',
+      date: '2026–27 - Ongoing',
+      image: './assets/images/chetana/chetana.jpg',
       stats: {
-        participants: '14+ Students',
+        participants: 'Nyasa School',
         duration: 'Weekly Sessions',
       },
-      tags: ['Elementary Education', 'NCERT', 'Weekly Tests'],
+      tags: ['Foundational Learning', 'NCERT', 'Pathway Programme'],
       location: 'Nyasa School, IITGN',
-      pageId: 'chetana', // Unique identifier for scrolling
-      pageUrl: 'activities.html', // Page to navigate to
+      pageId: 'chetana',
+      pageUrl: 'activities.html',
     },
     {
-      title: 'Akanksha Program',
-      description:
-        'Empowering young minds in Palaj and Basan, focusing on Government school children in grades 6th to 8th with interactive learning sessions.',
+      title: 'Akanksha Programme',
+      description: 'Empowering children at Basan through learning and mentorship. The programme supports Grades 6–8 and prepares younger students in Grades 4–5 for JNV and Gyansetu entrance examinations.',
       category: 'education',
-      date: '2026 - Ongoing',
-      image: './assets/images/akanksha/20240912_163358.jpg',
+      date: '2026–27 - Ongoing',
+      image: './assets/images/akanksha/Akanksha 3 (1).jpg',
       stats: {
-        participants: '100+ Students',
-        duration: 'Weekly Sessions',
+        participants: 'Basan School',
+        duration: 'Ongoing Programme',
       },
-      tags: ['Government Schools', 'Mentorship', 'Empowerment'],
-      location: 'Palaj & Basan Schools',
+      tags: ['Government School', 'Mentorship', 'JNV & Gyansetu Preparation'],
+      location: 'Basan',
       pageId: 'akanksha',
       pageUrl: 'activities.html',
     },
     {
-      title: 'Nyasa Summer Camp',
-      description:
-        '10-day summer camp for 100+ children with activities including art, music, dance, science experiments, sports, and basic computer skills.',
+      title: 'Summer & Winter Camps',
+      description: 'Annual summer and winter camps for children from nearby villages, featuring creative activities, science, sports, computer literacy, and opportunities to explore new interests.',
       category: 'summer-camp',
-      date: 'May 25 - June 3, 2023',
-      image: './assets/images/summercamp/Copy of _DSC0324.JPG',
+      date: 'Annual Programmes',
+      image: './assets/images/gallery/summercamp2026 (1).JPG',
       stats: {
-        participants: '100+ Children',
-        duration: '10 Days',
+        participants: 'Nearby Village Children',
+        duration: 'Seasonal Camps',
       },
-      tags: ['Art & Music', 'Science', 'Sports', 'Computers'],
-      location: 'Government Primary School, Palaj',
-      pageId: 'summer-camp-2023',
-      pageUrl: 'activities.html',
+      tags: ['Summer Camp', 'Winter Camp', 'Art & Science', 'Sports'],
+      location: 'IIT Gandhinagar and Nearby Villages',
+      pageId: 'summer-camp',
+      pageUrl: 'summercamp.html#camps',
     },
     {
-      title: 'Sanjeevani Medical Camp',
-      description:
-        "8th Sanjeevani health camp serving 500+ people with basic health checkups, medication, cancer awareness stalls and children's games.",
+      title: 'Sanjeevani Health Camps',
+      description: 'Organizing health camps in nearby villages to provide medical checkups, medication, health awareness, and follow-up support.',
       category: 'healthcare',
-      date: 'February 4, 2024',
-      image: './assets/images/sanjeevani/DSC07195.JPG',
+      date: 'January 11, 2026',
+      image: './assets/images/sanjeevani/sanjeevani2025.JPG',
       stats: {
-        participants: '500+ Patients',
-        duration: '1 Day',
+        participants: '500+ People',
+        duration: '10th Camp',
       },
-      tags: ['Health Checkups', 'Medication', 'Cancer Awareness'],
-      location: 'Borij Village',
+      tags: ['Health Checkups', 'Medication', 'Health Awareness'],
+      location: 'Giyod Village',
       pageId: 'sanjeevani',
-      pageUrl: 'activities.html',
+      pageUrl: 'sanjeevani.html#health-camps',
     },
     {
-      title: 'Distribution Drive',
-      description:
-        'Organized four distribution drives benefiting construction workers, metro workers, and contractual staff with essential items.',
-      category: 'community',
-      date: 'Multiple Events 2024',
-      image: './assets/images/other/dist.jpg',
+      title: 'Festivals with Nyasa Kids',
+      description: 'Celebrating festivals such as Diwali, Holi, Ganesh Chaturthi, Onam, and Raksha Bandhan with Nyasa children through cultural activities, gifts, and shared experiences.',
+      category: 'cultural',
+      date: 'Throughout the Year',
+      image: './assets/images/gallery/diwali.JPG',
       stats: {
-        participants: '500+ Families',
-        duration: 'Multiple Events',
+        participants: 'Nyasa Children',
+        duration: 'Year-round Celebrations',
       },
-      tags: ['Clothing', 'Bedding', 'Footwear', 'Essentials'],
+      tags: ['Diwali', 'Holi', 'Ganesh Chaturthi', 'Onam'],
+      location: 'IIT Gandhinagar and Nearby Villages',
+      pageId: 'festivals',
+      pageUrl: 'gallery.html?filter=festivals#gallery-grid',
+    },
+    {
+      title: 'School Events & Activities',
+      description: 'Beyond regular classes, children enjoy playtime, Art@IITGN activities, and events organized with the wider IITGN community.',
+      category: 'community',
+      date: 'Throughout the Year',
+      image: './assets/images/gallery/nyasa_school_2026_1.jpg',
+      stats: {
+        participants: 'Nyasa Children',
+        duration: 'Year-round Activities',
+      },
+      tags: ['Playtime', 'Art@IITGN', 'IITGN Community'],
+      location: 'Nyasa School, IITGN',
+      pageId: 'school-events',
+      pageUrl: 'gallery.html?filter=otherActivities#gallery-grid',
+    },
+    {
+      title: 'Distribution Drives',
+      description: 'Monthly distribution drives at various locations, providing essential items to communities.',
+      category: 'community',
+      date: 'Monthly Drives',
+      image: './assets/images/events/distribution-drives-2026.jpg',
+      stats: {
+        participants: 'Multiple Communities',
+        duration: 'Monthly Drives',
+      },
+      tags: ['Clothing', 'Footwear', 'Bedding', 'Essentials'],
       location: 'Various Locations',
       pageId: 'distribution-drive',
-      pageUrl: 'activities.html',
+      pageUrl: 'distribution.html',
     },
-    {
-      title: 'Ganesh Chaturthi Celebration',
-      description:
-        'Basan Kids joined Ganesh Utsav celebrations at IITGN, creating portraits, inspired by Chandrayaan 2 theme, and receiving stationery kits.',
-      category: 'cultural',
-      date: 'September 2024',
-      image: './assets/images/other/ganesh.jpg',
-      stats: {
-        participants: '50+ Children',
-        duration: '1 Day',
-      },
-      tags: ['Cultural Celebration', 'Creative Activities', 'Chandrayaan 2'],
-      location: 'IIT Gandhinagar',
-      pageId: 'ganesh-chaturthi',
-      pageUrl: 'activities.html',
-    },
-    {
-      title: 'Wildlife Week Celebration',
-      description:
-        'Nature Fest with documentary screenings, interactive quizzes, wild species exhibitions, and fancy dress show for Palaj school children.',
-      category: 'environment',
-      date: 'October 2024',
-      image: './assets/images/other/Wildlife_celeberation.png',
-      stats: {
-        participants: '80+ Students',
-        duration: '1 Week',
-      },
-      tags: ['Wildlife Conservation', 'Documentary', 'Nature Fest'],
-      location: 'Palaj Government School',
-      pageId: 'wildlife-week',
-      pageUrl: 'activities.html',
-    },
-    {
-      title: 'Taare Zameen Par',
-      description:
-        'Star gazing session with Odyssey - The Astronomy Club. Children observed Jupiter and the moon through telescopes.',
-      category: 'education',
-      date: '2024',
-      image: './assets/images/other/Taare_Zameen_Par.png',
-      stats: {
-        participants: '60+ Students',
-        duration: 'Evening Session',
-      },
-      tags: ['Astronomy', 'Telescope', 'Odyssey Collaboration'],
-      location: 'Basan Government School',
-      pageId: 'taare-zameen-par',
-      pageUrl: 'activities.html',
-    },
-  ]
-
+]
   // Check if carousel elements exist
   const carouselTrack = document.querySelector('.activities-carousel-track')
   const carouselDots = document.querySelector('.carousel-dots')
