@@ -21,13 +21,7 @@
 
 
 
-  <!-- EmailJS -->
-  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
-  <script type="text/javascript">
-    (function () {
-      emailjs.init("em7z6sDqcxCGKB88W"); // Replace with your EmailJS public key
-    })();
-  </script>
+ 
 
   <style>
     .activePage {
@@ -268,7 +262,7 @@
   <script src="script.js"></script>
 
 
-  <script>
+<script>
     // Initialize AOS
     AOS.init({
       duration: 1000,
@@ -276,7 +270,7 @@
       offset: 100
     });
 
-   
+    document.addEventListener('DOMContentLoaded', function () {
       // Donation amount selection
       const amountButtons = document.querySelectorAll('.amount-btn');
       const customAmountInput = document.getElementById('customAmount');
@@ -288,15 +282,19 @@
           // Add active class to clicked button
           this.classList.add('active');
           // Clear custom amount
-          customAmountInput.value = '';
+          if (customAmountInput) {
+            customAmountInput.value = '';
+          }
         });
       });
 
       // Custom amount input
-      customAmountInput.addEventListener('input', function () {
-        // Remove active class from amount buttons when custom amount is entered
-        amountButtons.forEach(btn => btn.classList.remove('active'));
-      });
+      if (customAmountInput) {
+        customAmountInput.addEventListener('input', function () {
+          // Remove active class from amount buttons when custom amount is entered
+          amountButtons.forEach(btn => btn.classList.remove('active'));
+        });
+      }
 
       // Donation frequency selection
       const frequencyButtons = document.querySelectorAll('.frequency-btn');
@@ -307,32 +305,30 @@
         });
       });
 
-      
-
       // Donation button click
       const donateButton = document.querySelector('.donate-button');
-      donateButton.addEventListener('click', function (e) {
-        const selectedAmountBtn = document.querySelector('.amount-btn.active');
-        const customAmount = customAmountInput.value;
-        const selectedFrequency = document.querySelector('.frequency-btn.active');
+      if (donateButton) {
+        donateButton.addEventListener('click', function (e) {
+          const selectedAmountBtn = document.querySelector('.amount-btn.active');
+          const customAmount = customAmountInput ? customAmountInput.value : '';
+          const selectedFrequency = document.querySelector('.frequency-btn.active');
 
-        let amount = 5000; // Default amount
+          let amount = 5000; // Default amount
 
-        if (selectedAmountBtn) {
-          amount = selectedAmountBtn.getAttribute('data-amount');
-        } else if (customAmount && customAmount >= 100) {
-          amount = customAmount;
-        }
+          if (selectedAmountBtn) {
+            amount = selectedAmountBtn.getAttribute('data-amount');
+          } else if (customAmount && customAmount >= 100) {
+            amount = customAmount;
+          }
 
-        const frequency = selectedFrequency ? selectedFrequency.getAttribute('data-frequency') : 'one-time';
+          const frequency = selectedFrequency ? selectedFrequency.getAttribute('data-frequency') : 'one-time';
 
-        // You can add analytics or tracking here
-        console.log(`Donation: ₹${amount} (${frequency})`);
+          // You can add analytics or tracking here
+          console.log(`Donation: ₹${amount} (${frequency})`);
 
-        // The actual donation will be handled by the IITGN donation portal
-      });
-
-
+          // The actual donation will be handled by the IITGN donation portal
+        });
+      }
     });
   </script>
 </body>
