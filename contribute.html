@@ -60,10 +60,7 @@
               <i class="fas fa-hand-holding-heart"></i>
               Donate Now
             </a>
-            <a href="#volunteer" class="cta-button secondary">
-              <i class="fas fa-hands-helping"></i>
-              Become a Volunteer
-            </a>
+            
           </div>
         </div>
         <div class="hero-image">
@@ -184,169 +181,7 @@
   </section>
 
 
-  <!-- Volunteer Section -->
-  <section id="volunteer" class="volunteer-section">
-    <div class="section-container">
-      <div class="section-header" data-aos="fade-up">
-        <h2 class="section-title">Become a Volunteer</h2>
-        <p class="section-subtitle">Join our mission to make a difference in the community</p>
-      </div>
-
-      <div class="volunteer-container">
-        <!-- Volunteer Programs -->
-        <div class="programs-sidebar" data-aos="fade-right">
-          <h3>Volunteer Programs</h3>
-          <div class="program-list">
-            <div class="program-item active" data-program="chetana">
-              <div class="program-icon">
-                <i class="fas fa-lightbulb"></i>
-              </div>
-              <div class="program-info">
-                <h4>Chetana</h4>
-                <p>Digital Literacy Program</p>
-              </div>
-            </div>
-
-            <div class="program-item" data-program="akanksha">
-              <div class="program-icon">
-                <i class="fas fa-graduation-cap"></i>
-              </div>
-              <div class="program-info">
-                <h4>Akanksha</h4>
-                <p>Empower Young Minds</p>
-              </div>
-            </div>
-
-            <div class="program-item" data-program="summer-camp">
-              <div class="program-icon">
-                <i class="fas fa-sun"></i>
-              </div>
-              <div class="program-info">
-                <h4>Summer Camp</h4>
-                <p>Children's Learning Program</p>
-              </div>
-            </div>
-
-            <div class="program-item" data-program="winter-camp">
-              <div class="program-icon">
-                <i class="fas fa-snowflake"></i>
-              </div>
-              <div class="program-info">
-                <h4>Winter Camp</h4>
-                <p>Seasonal Activities</p>
-              </div>
-            </div>
-
-            <div class="program-item" data-program="sanjeevani">
-              <div class="program-icon">
-                <i class="fas fa-heartbeat"></i>
-              </div>
-              <div class="program-info">
-                <h4>Sanjeevani</h4>
-                <p>Medical Camp Volunteering</p>
-              </div>
-            </div>
-
-            <div class="program-item" data-program="general">
-              <div class="program-icon">
-                <i class="fas fa-hands-helping"></i>
-              </div>
-              <div class="program-info">
-                <h4>General Volunteer</h4>
-                <p>Various Activities</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Volunteer Form -->
-        <div class="volunteer-form-container" data-aos="fade-left">
-          <h3>Volunteer Application Form</h3>
-          <form id="volunteerForm">
-            <div class="form-group">
-              <label for="fullName">Full Name *</label>
-              <input type="text" id="fullName" name="fullName" required>
-            </div>
-
-            <div class="form-row">
-              <div class="form-group">
-                <label for="email">Email Address *</label>
-                <input type="email" id="email" name="email" required>
-              </div>
-
-              <div class="form-group">
-                <label for="phone">Phone Number *</label>
-                <input type="tel" id="phone" name="phone" required>
-              </div>
-            </div>
-
-            <div class="form-row">
-              <div class="form-group">
-                <label for="age">Age *</label>
-                <input type="number" id="age" name="age" min="16" max="60" required>
-              </div>
-
-              <div class="form-group">
-                <label for="occupation">Occupation/Student</label>
-                <input type="text" id="occupation" name="occupation">
-              </div>
-            </div>
-
-            <div class="form-group">
-              <label for="selectedProgram">Program Interest *</label>
-              <select id="selectedProgram" name="selectedProgram" required>
-                <option value="" disabled selected>Select a program</option>
-                <option value="Chetana - Digital Literacy Program">Chetana - Digital Literacy Program</option>
-                <option value="Akanksha - Empower Young Minds">Akanksha - Empower Young Minds</option>
-                <option value="Summer Camp - Children's Learning Program">Summer Camp - Children's Learning Program
-                </option>
-                <option value="Winter Camp - Seasonal Activities">Winter Camp - Seasonal Activities</option>
-                <option value="Sanjeevani - Medical Camp">Sanjeevani - Medical Camp</option>
-                <option value="General Volunteer - Various Activities">General Volunteer - Various Activities</option>
-              </select>
-            </div>
-
-            <div class="form-group">
-              <label for="availability">Availability *</label>
-              <select id="availability" name="availability" required>
-                <option value="" disabled selected>Select availability</option>
-                <option value="Weekends">Weekends</option>
-                <option value="Weekdays">Weekdays</option>
-                <option value="Both Weekends & Weekdays">Both Weekends & Weekdays</option>
-                <option value="Flexible">Flexible</option>
-              </select>
-            </div>
-
-            <div class="form-group">
-              <label for="skills">Skills & Experience</label>
-              <textarea id="skills" name="skills" rows="3"
-                placeholder="Tell us about your skills, experience, or why you want to volunteer..."></textarea>
-            </div>
-
-            <div class="form-group checkbox-group">
-              <label class="consent-wrapper">
-                <input type="checkbox" class="consent-checkbox" name="consent" required>
-              </label>
-
-              <span class="consent-text">
-                I agree to receive communication from Nyasa regarding volunteer opportunities
-              </span>
-            </div>
-
-
-
-            <button type="submit" class="submit-button">
-              <i class="fas fa-paper-plane"></i>
-              Submit Application
-            </button>
-
-            <div id="formMessage" class="form-message"></div>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
-
+ 
 
   <!-- Contact Info -->
   <section class="contact-section" data-aos="fade-up">
@@ -441,32 +276,7 @@
       offset: 100
     });
 
-    // Volunteer form program selection
-    document.addEventListener('DOMContentLoaded', function () {
-      const programItems = document.querySelectorAll('.program-item');
-      const programSelect = document.getElementById('selectedProgram');
-
-      programItems.forEach(item => {
-        item.addEventListener('click', function () {
-          // Remove active class from all items
-          programItems.forEach(i => i.classList.remove('active'));
-          // Add active class to clicked item
-          this.classList.add('active');
-
-          // Update form selection
-          const programName = this.querySelector('h4').textContent;
-          const programDesc = this.querySelector('p').textContent;
-          const programValue = `${programName} - ${programDesc}`;
-
-          // Find and select the option
-          Array.from(programSelect.options).forEach(option => {
-            if (option.text === programValue) {
-              option.selected = true;
-            }
-          });
-        });
-      });
-
+   
       // Donation amount selection
       const amountButtons = document.querySelectorAll('.amount-btn');
       const customAmountInput = document.getElementById('customAmount');
@@ -497,70 +307,7 @@
         });
       });
 
-      // Volunteer form submission with EmailJS
-      const volunteerForm = document.getElementById("volunteerForm");
-      const formMessage = document.getElementById("formMessage");
-
-      volunteerForm.addEventListener("submit", function (e) {
-        e.preventDefault();
-
-        const formData = new FormData(volunteerForm);
-        const data = Object.fromEntries(formData.entries());
-
-        if (!data.consent) {
-          showMessage("Please accept consent checkbox", "error");
-          return;
-        }
-
-        const templateParams = {
-          fullName: data.fullName,
-          email: data.email,
-          phone: data.phone,
-          age: data.age,
-          occupation: data.occupation || "Not specified",
-          selectedProgram: data.selectedProgram,
-          availability: data.availability,
-          skills: data.skills || "Not specified",
-          timestamp: new Date().toLocaleString()
-        };
-
-        const submitBtn = volunteerForm.querySelector(".submit-button");
-        const originalText = submitBtn.innerHTML;
-
-        submitBtn.innerHTML = "Sending...";
-        submitBtn.disabled = true;
-
-        emailjs
-          .send(
-            "service_gcqtbld",     // SERVICE ID
-            "template_9wafz8l",    // TEMPLATE ID
-            templateParams
-          )
-          .then(() => {
-            showMessage("Application submitted successfully!", "success");
-            volunteerForm.reset();
-          })
-          .catch((error) => {
-            console.error(error);
-            showMessage("Failed to send application. Try again.", "error");
-          })
-          .finally(() => {
-            submitBtn.innerHTML = originalText;
-            submitBtn.disabled = false;
-          });
-      });
-
-
-      function showMessage(msg, type) {
-        formMessage.textContent = msg;
-        formMessage.className = "form-message " + type;
-        formMessage.style.display = "block";
-
-        setTimeout(() => {
-          formMessage.style.display = "none";
-        }, 5000);
-      }
-
+      
 
       // Donation button click
       const donateButton = document.querySelector('.donate-button');
