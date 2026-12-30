@@ -167,91 +167,134 @@ class AboutPage {
   loadPreviousTeams() {
     const previousTeams = [
       {
-        year: '2026',
-        type: 'core',
-        members: [
-          {
-            name: 'Pravalli Matta',
-            class: '2023',
-            department: 'Electrical Engineering',
-          },
-          {
-            name: 'Prabhat Kumar',
-            class: '2022',
-            department: 'Physics',
-          },
-        ],
-      },
-      {
         year: '2025',
         type: 'core',
         members: [
-          {
-            name: 'Trushika Parmar',
-            class: '2021',
-            department: 'Mechanical Engineering',
-          },
-          {
-            name: 'Prasad Pawar',
-            class: '2022',
-            department: 'Physics',
-          },
+          { name: 'Prabhat Kumar', class: '2022', department: 'Physics' },
+          { name: 'Pravalli Matta', class: '2023', department: 'Electrical Engineering' },
         ],
       },
       {
         year: '2024',
         type: 'core',
         members: [
-          {
-            name: 'Vishal Ghoniya',
-            class: '2024',
-            department: 'Computer Science Engineering',
-          },
-          { name: 'Aman Raj', class: '2024', department: 'Civil Engineering' },
+          { name: 'Prasad Pawar', class: '2022', department: 'Physics' },
+          { name: 'Trushika Parmar', class: '2021', department: 'Mechanical Engineering' },
         ],
       },
       {
         year: '2023',
         type: 'core',
         members: [
-          { name: 'Ankita Yadav', class: '2023', department: 'Mathematics' },
-          {
-            name: 'Prasanth P Nair',
-            class: '2023',
-            department: 'Mechanical Engineering',
-          },
+          { name: 'Aman Raj', class: '2024', department: 'Civil Engineering' },
+          { name: 'Vishal Ghoniya', class: '2024', department: 'Computer Science Engineering' },
         ],
       },
       {
         year: '2022',
         type: 'core',
         members: [
-          { name: 'Anukesh K A', class: '2022', department: 'Earth Science' },
-
-          { name: 'Krishna', class: '2022', department: 'Bioengineering' },
+          { name: 'Ankita Yadav', class: '2023', department: 'Mathematics' },
+          { name: 'Prasanth P Nair', class: '2024', department: 'Mechanical Engineering' },
         ],
       },
       {
         year: '2021',
         type: 'core',
         members: [
-          { name: 'Aishwarya Malve', class: '2022', department: 'Civil' },
-          { name: 'Vaibhav Saini', class: '2021', department: 'Mechanical' },
-          { name: 'Viraj Shah', class: '2021', department: 'Mechanical' },
+          { name: 'Anukesh K A', class: '2022', department: 'Earth Science' },
+          { name: 'Dewanshi', class: '2022', department: 'Physics' },
+          { name: 'Snehal Gohad', class: '2023', department: 'Civil Engineering' },
         ],
       },
       {
         year: '2020',
         type: 'core',
         members: [
-          { name: 'Shubham Baheti', class: '2021', department: 'Civil' },
-          { name: 'Ajay Meena', class: '2021', department: 'Electrical' },
-          {
-            name: 'Surabhi Torne',
-            class: '2021',
-            department: '	Material Science',
-          },
+          { name: 'Aishwarya Malve', class: '2022', department: 'Civil' },
+          { name: 'Krishna', class: '2022', department: 'Bioengineering' },
+          { name: 'Vaibhav Saini', class: '2022', department: 'Mechanical' },
+          { name: 'Viraj Shah', class: '2022', department: 'Mechanical' },
+        ],
+      },
+      {
+        year: '2019',
+        type: 'core',
+        members: [
           { name: 'Utsav Racca', class: '2021', department: 'Civil' },
+          { name: 'Surabhi Torne', class: '2021', department: 'Material Science' },
+          { name: 'Ajay Meena', class: '2021', department: 'Electrical' },
+          { name: 'Shubham Baheti', class: '2021', department: 'Civil' },
+        ],
+      },
+      {
+        year: '2018',
+        type: 'core',
+        members: [
+          { name: 'C R Greeshma', class: '2020', department: 'Material Science' },
+          { name: 'Tanisha Aggrawal', class: '2020', department: 'Material Science' },
+          { name: 'Mayank Kumar', class: '2020', department: 'Civil Engineering' },
+          { name: 'Rahul Rajeev', class: '2020', department: 'Material Science' },
+        ],
+      },
+      {
+        year: '2017',
+        type: 'core',
+        members: [
+          { name: 'Hardeep', class: '2017', department: '' },
+          { name: 'Mandelem Manikanta', class: '2019', department: 'Electrical Engineering' },
+          { name: 'Saksham Singal', class: '2019', department: 'Mechanical Engineering' },
+          { name: 'Siddhant Gulecha', class: '2019', department: 'Civil Engineering' },
+        ],
+      },
+      {
+        year: '2016',
+        type: 'core',
+        members: [
+          { name: 'Zainab Patel', class: '2018', department: 'Material Science' },
+          { name: 'Varun Aggarwal', class: '2018', department: 'Electrical Engineering' },
+          { name: 'Anusha Gupta', class: '2018', department: 'Civil Engineering' },
+          { name: 'Vasudev Gohil', class: '2018', department: 'Electrical Engineering' },
+        ],
+      },
+      {
+        year: '2015',
+        type: 'core',
+        members: [
+          { name: 'Prerna Singh', class: '2017', department: 'Civil Engineering' },
+          { name: 'Kushal Salecha', class: '2016', department: 'Electrical Engineering' },
+        ],
+      },
+      {
+        year: '2014',
+        type: 'core',
+        members: [
+          { name: 'Akash Keshav Singh', class: '2015', department: 'Mechanical Engineering' },
+          { name: 'Kushal Salecha', class: '2016', department: 'Electrical Engineering' },
+          { name: 'Geethanjali S D', class: '2014', department: '' },
+          { name: 'Prerna Singh', class: '2017', department: 'Civil Engineering' },
+        ],
+      },
+      {
+        year: '2013',
+        type: 'core',
+        members: [
+          { name: 'Akash Keshav Singh', class: '2015', department: 'Mechanical Engineering' },
+          { name: 'Kushal Salecha', class: '2016', department: 'Electrical Engineering' },
+        ],
+      },
+      {
+        year: '2012',
+        type: 'core',
+        members: [
+          { name: 'Akash Keshav Singh', class: '2015', department: 'Mechanical Engineering' },
+        ],
+      },
+      {
+        year: '2011',
+        type: 'core',
+        members: [
+          { name: 'Akash Keshav Singh', class: '2015', department: 'Mechanical Engineering' },
         ],
       },
     ]
@@ -296,7 +339,7 @@ class AboutPage {
                             ${team.members
               .map(
                 (member) => `
-                                <p><strong>${member.name}</strong> - ${member.department})</p>
+                                <p><strong>${member.name}</strong> - ${member.department}</p>
                             `,
               )
               .join('')}
@@ -309,46 +352,67 @@ class AboutPage {
     }
   }
 
-  loadPreviousCoreTable() {
+ loadPreviousCoreTable() {
     const previousCore = [
+      // 2025
       { name: 'Prabhat Kumar', class: '2022', department: 'Physics' },
       { name: 'Pravalli Matta', class: '2023', department: 'Electrical' },
+
+      // 2024
       { name: 'Trushika Parmar', class: '2021', department: 'Mechanical' },
       { name: 'Prasad Pawar', class: '2022', department: 'Physics' },
-      { name: 'Aishwarya Malve', class: '2022', department: 'Civil' },
-      { name: 'Ajay Meena', class: '2021', department: 'Electrical' },
-      { name: 'Akash Keshav Singh', class: '2015', department: 'Mechanical' },
-      { name: 'Ankita Yadav', class: '2023', department: 'Mathematics' },
-      { name: 'Anukesh K A', class: '2022', department: 'Earth Science' },
-      { name: 'Anusha Gupta', class: '2018', department: 'Civil' },
-      { name: 'C R Greeshma', class: '2020', department: 'Material Science' },
-      { name: 'Dewanshi', class: '2022', department: 'Physics' },
-      { name: 'Krishna', class: '2022', department: 'Bioengineering' },
-      { name: 'Kushal Salecha', class: '2016', department: 'Electrical' },
-      { name: 'Mandelem Manikanta', class: '2019', department: 'Electrical' },
-      { name: 'Mayank Kumar', class: '2020', department: 'Civil' },
-      { name: 'Prasanth P Nair', class: '2024', department: 'Mechanical' },
-      { name: 'Prerna Singh', class: '2017', department: 'Civil' },
-      { name: 'Rahul Rajeev', class: '2020', department: 'Material Science' },
-      { name: 'Saksham Singal', class: '2019', department: 'Mechanical' },
-      { name: 'Shubham Baheti', class: '2021', department: 'Civil' },
-      { name: 'Siddhant Gulecha', class: '2019', department: 'Civil' },
-      { name: 'Snehal Gohad', class: '2023', department: 'Civil' },
-      { name: 'Surabhi Torne', class: '2021', department: 'Material Science' },
-      {
-        name: 'Tanisha Aggrawal',
-        class: '2020',
-        department: 'Material Science',
-      },
-      { name: 'Utsav Racca', class: '2021', department: 'Civil' },
-      { name: 'Vaibhav Saini', class: '2022', department: 'Mechanical' },
-      { name: 'Varun Aggarwal', class: '2018', department: 'Electrical' },
-      { name: 'Vasudev Gohil', class: '2018', department: 'Electrical' },
-      { name: 'Viraj Shah', class: '2022', department: 'Mechanical' },
-      { name: 'Zainab Patel', class: '2018', department: 'Material Science' },
+
+      // 2023
       { name: 'Vishal Ghoniya', class: '2024', department: 'Computer Science' },
       { name: 'Aman Raj', class: '2024', department: 'Civil' },
-    ]
+
+      // 2022
+      { name: 'Ankita Yadav', class: '2023', department: 'Mathematics' },
+      { name: 'Prasanth P Nair', class: '2024', department: 'Mechanical' },
+
+      // 2021
+      { name: 'Anukesh K A', class: '2022', department: 'Earth Science' },
+      { name: 'Dewanshi', class: '2022', department: 'Physics' },
+      { name: 'Snehal Gohad', class: '2023', department: 'Civil' },
+
+      // 2020
+      { name: 'Aishwarya Malve', class: '2022', department: 'Civil' },
+      { name: 'Krishna', class: '2022', department: 'Bioengineering' },
+      { name: 'Vaibhav Saini', class: '2022', department: 'Mechanical' },
+      { name: 'Viraj Shah', class: '2022', department: 'Mechanical' },
+
+      // 2019
+      { name: 'Utsav Racca', class: '2021', department: 'Civil' },
+      { name: 'Surabhi Torne', class: '2021', department: 'Material Science' },
+      { name: 'Ajay Meena', class: '2021', department: 'Electrical' },
+      { name: 'Shubham Baheti', class: '2021', department: 'Civil' },
+
+      // 2018
+      { name: 'C R Greeshma', class: '2020', department: 'Material Science' },
+      { name: 'Tanisha Aggrawal', class: '2020', department: 'Material Science' },
+      { name: 'Mayank Kumar', class: '2020', department: 'Civil' },
+      { name: 'Rahul Rajeev', class: '2020', department: 'Material Science' },
+
+      // 2017
+      { name: 'Hardeep', class: '2017', department: '' },
+      { name: 'Mandelem Manikanta', class: '2019', department: 'Electrical' },
+      { name: 'Saksham Singal', class: '2019', department: 'Mechanical' },
+      { name: 'Siddhant Gulecha', class: '2019', department: 'Civil' },
+
+      // 2016
+      { name: 'Zainab Patel', class: '2018', department: 'Material Science' },
+      { name: 'Varun Aggarwal', class: '2018', department: 'Electrical' },
+      { name: 'Anusha Gupta', class: '2018', department: 'Civil' },
+      { name: 'Vasudev Gohil', class: '2018', department: 'Electrical' },
+
+      // 2014–2015
+      { name: 'Geethanjali S D', class: '2014', department: '' },
+      { name: 'Prerna Singh', class: '2017', department: 'Civil' },
+
+      // 2011–2014
+      { name: 'Akash Keshav Singh', class: '2015', department: 'Mechanical' },
+      { name: 'Kushal Salecha', class: '2016', department: 'Electrical' },
+    ];
 
     if (this.prevCoreTable) {
       this.prevCoreTable.innerHTML = previousCore
